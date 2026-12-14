@@ -1,0 +1,28 @@
+Generated 2026-12-12T20:56:13
+Model version: v1.0.0-a45373e2-s2026   Data hash: a45373e2463e
+==============================================================================
+AT-01  A best-selling item sells out early
+Item under test (highest mean sales with >=3 stock-outs in training): veg_meals
+Stock-out rows for this item in training: 10 of 41
+
+Evidence table (first 8 stock-out days):
+| service_date | units_prepared | units_sold | sold_out_time | demand_est_censor_aware | model_mean_naive | model_mean_censor_aware |
+|---|---|---|---|---|---|---|
+| 2026-08-04 | 150 | 150 | 14:03 | 161.2 | 145.0 | 149.9 |
+| 2026-08-13 | 145 | 145 | 14:14 | 157.3 | 144.2 | 147.9 |
+| 2026-08-18 | 163 | 163 | 14:14 | 169.6 | 141.7 | 144.6 |
+| 2026-08-25 | 150 | 150 | 14:02 | 159.4 | 141.7 | 144.6 |
+| 2026-08-26 | 165 | 165 |  | 172.5 | 150.3 | 150.6 |
+| 2026-09-07 | 142 | 142 | 14:12 | 152.7 | 140.3 | 141.4 |
+| 2026-09-14 | 153 | 153 | 13:56 | 162.1 | 143.6 | 146.5 |
+| 2026-09-17 | 149 | 149 | 14:03 | 162.0 | 147.6 | 153.3 |
+
+Check 1 - every row with leftover=0 is flagged censored: True
+Check 2 - censor-aware demand estimate >= observed sales on all sold-out rows, mean uplift +9.4 units: True
+Synthetic ground truth (evaluation only): mean error vs true demand on these rows -> 'sales = demand' -11.4, censor-aware estimate -2.0  [PASS: censor-aware bias is smaller]
+Check 3 - next-service advice (2026-10-26, no event, regular day) for veg_meals:
+    naive 'sales = demand' model -> prepare 141 (mean 140.3)
+    censoring-aware model        -> prepare 142 (mean 141.4, 80% interval 124-159)
+    censor-aware >= naive: True
+
+RESULT: PASS

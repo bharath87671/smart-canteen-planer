@@ -1,0 +1,15 @@
+service_date,item_id,issue,action
+2026-08-03,paneer_roll,unexplained_gap(+2),excluded from training/evaluation; needs manual check
+2026-08-17,veg_meals,unexplained_gap(+2),excluded from training/evaluation; needs manual check
+2026-08-20,fresh_juice,unexplained_gap(-2),excluded from training/evaluation; needs manual check
+2026-08-31,veg_meals,unexplained_gap(+2),excluded from training/evaluation; needs manual check
+2026-09-04,veg_meals,unexplained_gap(+2),excluded from training/evaluation; needs manual check
+2026-09-23,curd_rice,unexplained_gap(-2),excluded from training/evaluation; needs manual check
+2026-09-25,curd_rice,unexplained_gap(+2),excluded from training/evaluation; needs manual check
+2026-10-01,curd_rice,unexplained_gap(-2),excluded from training/evaluation; needs manual check
+2026-10-02,chicken_biryani,unexplained_gap(+3),excluded from training/evaluation; needs manual check
+2026-10-08,chicken_biryani,unexplained_gap(-3),excluded from training/evaluation; needs manual check
+2026-10-13,curd_rice,unexplained_gap(-2),excluded from training/evaluation; needs manual check
+2026-10-21,veg_meals,unexplained_gap(+3),excluded from training/evaluation; needs manual check
+2026-10-22,veg_meals,unexplained_gap(+3),excluded from training/evaluation; needs manual check
+2026-09-08,ALL,closure/manual exclusion,day excluded (Closed - water supply failure)

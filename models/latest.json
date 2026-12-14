@@ -1,0 +1,14 @@
+{
+  "version": "v1.0.0-a45373e2-s2026",
+  "path": "demand_model_v1.0.0-a45373e2-s2026.joblib",
+  "data_hash": "a45373e2463e",
+  "holdout_start": "2026-10-05",
+  "train_rows": 255,
+  "trained_at": "2026-12-12T20:56:10",
+  "settings": {
+    "alpha": 0.001,
+    "em_iter": 12,
+    "seed": 2026,
+    "holdout_days": 15
+  }
+}

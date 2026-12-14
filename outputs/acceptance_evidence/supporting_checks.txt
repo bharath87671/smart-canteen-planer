@@ -1,0 +1,7 @@
+Generated 2026-12-12T20:56:13
+Model version: v1.0.0-a45373e2-s2026   Data hash: a45373e2463e
+==============================================================================
+FR-01 reconciliation: injected entry errors=13, flagged=13, missed=0, false alarms=0 -> PASS
+NFR-01 safe batch cap respected with penalty x50: True (capped items: 0)
+NFR-01 override above safe batch limit rejected: True
+NFR-03 manually corrected closure days (1) excluded from train/holdout: True

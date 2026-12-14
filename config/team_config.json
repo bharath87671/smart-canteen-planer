@@ -1,0 +1,22 @@
+{
+  "team_id": "TEAM-XX",
+  "mentor": "TBD",
+  "project_code": "ML-05",
+  "seed": 2026,
+  "currency": "INR",
+  "meal_slot": "lunch",
+  "start_date": "2026-08-03",
+  "n_weeks": 12,
+  "holdout_days": 15,
+  "forecast_interval": 0.8,
+  "baseline_buffer": 0.10,
+  "exam_weeks": [4, 9],
+  "items": [
+    {"item_id": "veg_meals",      "item_name": "Veg Meals",       "price": 60,  "unit_cost": 32, "salvage_value": 0, "shortage_penalty": 8,  "shelf_life_hours": 4, "max_safe_batch": 260, "base_demand": 140, "event_lift": 0.15, "rain_lift": 0.05,  "exam_lift": -0.10, "dispersion": 1.4},
+    {"item_id": "chicken_biryani","item_name": "Chicken Biryani", "price": 110, "unit_cost": 70, "salvage_value": 0, "shortage_penalty": 20, "shelf_life_hours": 3, "max_safe_batch": 170, "base_demand": 90,  "event_lift": 0.40, "rain_lift": 0.10,  "exam_lift": 0.00,  "dispersion": 1.6},
+    {"item_id": "paneer_roll",    "item_name": "Paneer Roll",     "price": 50,  "unit_cost": 28, "salvage_value": 0, "shortage_penalty": 6,  "shelf_life_hours": 3, "max_safe_batch": 120, "base_demand": 60,  "event_lift": 0.20, "rain_lift": 0.00,  "exam_lift": 0.10,  "dispersion": 1.5},
+    {"item_id": "curd_rice",      "item_name": "Curd Rice",       "price": 40,  "unit_cost": 18, "salvage_value": 0, "shortage_penalty": 4,  "shelf_life_hours": 4, "max_safe_batch": 140, "base_demand": 70,  "event_lift": 0.00, "rain_lift": -0.15, "exam_lift": 0.10,  "dispersion": 1.3},
+    {"item_id": "samosa",         "item_name": "Samosa",          "price": 15,  "unit_cost": 6,  "salvage_value": 1, "shortage_penalty": 2,  "shelf_life_hours": 6, "max_safe_batch": 240, "base_demand": 110, "event_lift": 0.50, "rain_lift": 0.25,  "exam_lift": 0.20,  "dispersion": 1.7},
+    {"item_id": "fresh_juice",    "item_name": "Fresh Juice",     "price": 35,  "unit_cost": 15, "salvage_value": 0, "shortage_penalty": 5,  "shelf_life_hours": 2, "max_safe_batch": 120, "base_demand": 50,  "event_lift": 0.35, "rain_lift": -0.30, "exam_lift": 0.20,  "dispersion": 1.5}
+  ]
+}

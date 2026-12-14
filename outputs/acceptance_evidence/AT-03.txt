@@ -1,0 +1,28 @@
+Generated 2026-12-12T20:56:13
+Model version: v1.0.0-a45373e2-s2026   Data hash: a45373e2463e
+==============================================================================
+AT-03  Mentor changes shortage penalty
+Service date 2026-10-26 (event_flag=1); penalty_mult scales each item's shortage_penalty
+(lost margin is unchanged). Costs in INR; each row is the expected cost of the quantities re-optimised for that penalty.
+
+| penalty_mult | total_qty | exp_waste_units | exp_short_units | exp_waste_cost | exp_lost_cost | exp_total_cost |
+|---|---|---|---|---|---|---|
+| 0.5 | 595.0 | 30.7 | 26.0 | 701.2 | 800.3 | 1501.5 |
+| 1.0 | 601.0 | 33.8 | 23.1 | 805.9 | 804.9 | 1610.8 |
+| 2.0 | 609.0 | 38.4 | 19.7 | 950.2 | 849.1 | 1799.3 |
+| 3.0 | 616.0 | 42.7 | 17.0 | 1097.9 | 860.6 | 1958.5 |
+
+Per-item recommended quantity:
+| item_id | qty @x0.5 | qty @x1.0 | qty @x2.0 | qty @x3.0 |
+|---|---|---|---|---|
+| veg_meals | 155 | 156 | 158 | 160 |
+| chicken_biryani | 98 | 100 | 102 | 104 |
+| paneer_roll | 60 | 61 | 62 | 63 |
+| curd_rice | 77 | 78 | 79 | 79 |
+| samosa | 145 | 146 | 147 | 148 |
+| fresh_juice | 60 | 60 | 61 | 62 |
+
+Trade-off reading: a higher penalty raises quantity (True), expected leftover rises (True),
+expected unmet demand falls (True).
+
+RESULT: PASS

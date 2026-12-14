@@ -1,0 +1,4 @@
+policy,waste_units,short_units,waste_cost,lost_sales_cost,total_cost,fill_rate_%,stockout_rows_%
+P1_manager_as_recorded,885.0,472.0,25379.0,12511.0,37890.0,94.02607264903178,26.744186046511626
+P2_rolling_baseline_+buffer,742.0,472.0,20529.0,12194.0,32723.0,94.02607264903178,32.55813953488372
+P3_model_newsvendor,393.0,592.0,7847.0,19999.0,27846.0,92.50727755980256,43.02325581395349

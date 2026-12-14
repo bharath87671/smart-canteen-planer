@@ -1,0 +1,11 @@
+service_date,item_id,event_flag,day_type,units_prepared,units_sold,censored,notes,true_or_est_demand,model_pred,baseline_pred,abs_err_model
+2026-10-14,chicken_biryani,0,regular,105,103,True,SURPRISE DAY: Unannounced inter-college cricket crowd; tray dropped,176.0,92.25964204754756,104.75,83.74035795245244
+2026-10-14,samosa,0,regular,141,141,True,SURPRISE DAY: Unannounced inter-college cricket crowd,201.0,117.91488434043578,138.25,83.08511565956422
+2026-10-14,fresh_juice,0,regular,58,58,True,SURPRISE DAY: Unannounced inter-college cricket crowd,126.0,53.267818616827846,48.75,72.73218138317216
+2026-10-05,chicken_biryani,0,exam,98,98,True,,116.0,81.86866248502861,95.75,34.13133751497139
+2026-10-20,veg_meals,0,regular,164,164,True,,176.0,144.6265412571013,143.5,31.37345874289869
+2026-10-15,veg_meals,0,regular,163,120,False,,120.0,147.94885022707285,143.0,27.948850227072853
+2026-10-22,samosa,0,regular,125,89,False,,89.0,115.83180172615243,124.5,26.831801726152435
+2026-10-21,samosa,0,regular,125,125,True,,172.0,146.8711507507402,137.5,25.128849249259787
+2026-10-05,samosa,0,exam,123,123,True,,146.0,121.56846309110524,109.75,24.431536908894756
+2026-10-08,samosa,1,exam,129,129,True,,184.0,160.14402547439872,123.0,23.855974525601283
